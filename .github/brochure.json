@@ -1,0 +1,63 @@
+{
+  "$schema": "https://raw.githubusercontent.com/mindattic/MindAttic.Agency/main/shared/brochure/brochure.schema.json",
+  "name": "GTFO.EZ.AbsurdMoves",
+  "kind": "mod",
+  "tagline": "Double jump, slide and slow time in GTFO's dark.",
+  "summary": "GTFO.EZ.AbsurdMoves adds new player moves to GTFO: double jump, ground pound, mantling, a sprint slide, a dodge and Max Payne bullet time, plus firing mid-air and mid-sprint. One key turns them all on.",
+  "pitchTitle": "Move like you're in a different game",
+  "pitch": [
+    "GTFO's agents are deliberate: they walk, sprint, crouch and jump, and the trigger goes dead the moment you run or leave the ground. AbsurdMoves gives them an action-game toolkit without touching a single game file.",
+    "Press **Home** and the moves come alive. Jump again in mid-air. Slam down into a shockwave that throws enemies back. Pull yourself up onto a ledge at eye height. Slide past an open doorway, turn and shoot into it, and keep sliding. Tap **Left Alt** and the whole game drops into slow motion for five seconds, with a muffled mix and a heartbeat underneath.",
+    "Because every move starts off and waits for Home, a serious run stays serious until you decide otherwise. Each move has its own switch and its own numbers, and the moves that affect enemies are broadcast so they work for the whole team."
+  ],
+  "audience": [
+    { "title": "Players who want a power fantasy", "text": "Turn a tense stealth crawl into a run-and-gun whenever the group feels like it." },
+    { "title": "Co-op groups", "text": "Ground pound and bullet time reach every player: the host shoves and slows the enemies, and everyone's event log says who triggered it." },
+    { "title": "Players who like to tune", "text": "Jump height, slide speed, dodge distance, bullet-time length and slow-down are all config values." }
+  ],
+  "features": [
+    { "title": "Double jump", "text": "Press Jump again in the air for a second jump at 1.5 times the ground jump's upward speed, once per jump." },
+    { "title": "Ground pound", "text": "Press Crouch high enough in the air to slam down with no fall damage, into a 5 m shockwave that shoves, staggers and hurts every enemy around you." },
+    { "title": "Mantling", "text": "Jump at a ledge no higher than your eyes while holding forward and you're pulled up and over onto it." },
+    { "title": "Slide", "text": "Crouch while sprinting to slide about 14 m. The camera stays free, so you can shoot sideways mid-slide." },
+    { "title": "Dodge", "text": "Hold Shift and double-tap W, A, S or D to dodge 6 m that way, for getting out of a homing projectile's path." },
+    { "title": "Bullet time", "text": "Tap **Left Alt** and everything slows to 30% for five seconds, eased in and out, with a 10 s cooldown and the same timing on every player's game." },
+    { "title": "Fire on the move", "text": "Your guns fire while you jump, fall or sprint, and sprinting carries on while you shoot." },
+    { "title": "One key for all of it", "text": "**Home** turns every move on or off at once, cancels anything in progress when it goes off, and tells the team." },
+    { "title": "Team-wide infinite health and ammo", "text": "**Insert** and **Delete**, from the shared GTFO.EZ code. With several family mods installed, only one answers." }
+  ],
+  "stepsTitle": "From install to airborne",
+  "steps": [
+    { "title": "Install it", "text": "Add **GtfoEZAbsurdMoves** from Thunderstore. It works with or without GTFO.EZ." },
+    { "title": "Drop in", "text": "Every move is off at the start of each level." },
+    { "title": "Press Home", "text": "Absurd Moves switch on, and your teammates' event logs say so." },
+    { "title": "Tune it later", "text": "`MindAttic.GTFO.EZ.AbsurdMoves.cfg` has a switch and numbers for every move." }
+  ],
+  "quickstart": {
+    "title": "Build it from source",
+    "text": "Needs the .NET 6 SDK and a GTFO profile with BepInEx and GTFO-API installed.",
+    "lang": "powershell",
+    "code": "git clone --recurse-submodules https://github.com/mindattic/Mods.GTFO.EZ.AbsurdMoves.git\ncd Mods.GTFO.EZ.AbsurdMoves\n.\\build.ps1 -Profile \"My Profile\""
+  },
+  "stack": ["C#", ".NET 6", "BepInEx 6 IL2CPP", "HarmonyX", "GTFO-API", "Thunderstore"],
+  "ecosystem": {
+    "title": "Part of the GTFO.EZ family",
+    "text": "AbsurdMoves is a GTFO.EZ companion: it compiles in GTFO.EZ.Shared for the shared keys and safe network events, works on its own, and shares one version number with the other three family mods, which release together.",
+    "related": [
+      { "name": "Mods.GTFO.EZ", "text": "The core easy-mode mod" },
+      { "name": "Mods.GTFO.EZ.AbsurdWeapons", "text": "Eighteen new weapons" },
+      { "name": "Mods.GTFO.EZ.AbsurdItems", "text": "Halo grenades, stims and artifact buffs" },
+      { "name": "Mods.GTFO.EZ.Shared", "text": "The code every family mod compiles in" }
+    ]
+  },
+  "status": {
+    "stage": "Released",
+    "headline": "v21 is live on Thunderstore; the move set is complete",
+    "text": "Move settings follow the host and bullet time reaches every player. v22 brings the docs up to date and ships in the family's lockstep release.",
+    "milestone": "AbsurdMoves v22 release: move settings follow the host, the README matches v22, and the listing shows v22."
+  },
+  "callToAction": "Press Home and find out",
+  "links": [
+    { "label": "GtfoEZAbsurdMoves on Thunderstore", "url": "https://thunderstore.io/c/gtfo/p/MindAttic/GtfoEZAbsurdMoves/" }
+  ]
+}
