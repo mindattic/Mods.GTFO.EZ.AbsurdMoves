@@ -28,12 +28,12 @@ A GTFO.EZ companion mod that adds player moves: double jump, ground pound, mantl
 |---|---|---|---|
 | 900 | GAM-T73 v22 release readiness | README ready for v22 | GAM-T74 README matches v22 (990): GAM-T75 |
 
-The release itself is G.EZ-T143 in Mods.GTFO.EZ (the family `/publish`).
+The release itself is G.EZ-T143 in Mods.GTFO.EZ (the family `/publish`). The whole product, built and unbuilt,
+is in [`SPEC.md`](SPEC.md); this milestone is its last.
 
 ## 5. Out of scope (not before this milestone)
-- New moves (high jump was removed on purpose in v18).
-- Syncing per-player movement numbers.
-- Open-ended bug hunts.
+None: this milestone finishes the product. Ideas rejected for good are in `docs/SPEC.md` §2.2 "Never in the
+product".
 
 ## 6. Current verified state
 - GtfoEZAbsurdMoves 21.0.0 is live on Thunderstore (API, 2026-11-27).
@@ -44,3 +44,6 @@ The release itself is G.EZ-T143 in Mods.GTFO.EZ (the family `/publish`).
 - 2026-11-27 — charter drafted from README/git log/tickets; Legion vote: Approve, plurality quorum reached,
   5 of 9 voters answered, consensus 1.0, no dissent.
 - Triage (G.EZ-T147): 3 open → done 2 (T64, T65), duplicate 0, wont-do 1 (T71), kept 0, new tasks 1 (T75).
+- 2026-11-30 — MAT-T360 consolidation: 3 open → done 0, superseded 0, wont-do 0, kept 3 (README targets reworded
+  to `docs/overview.md` and `package/README.md`); spec: built 11, active 1, next milestones 0 stories (MS-60 is
+  the finished product).

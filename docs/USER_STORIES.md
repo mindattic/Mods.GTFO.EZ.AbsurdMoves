@@ -94,5 +94,20 @@ _Nothing recorded yet._
 | GAM-T71 | 2026-11-24 | fix | wont-do | Hunt the whole repo for real bugs with no time limit and fix every confirmed one | portfolio reset: open-ended bughunt loop, no concrete defect |
 | GAM-T72 | 2026-11-26 | fix | closed | BulletTime: a failed trigger broadcast cancels the player's own bullet time | 8c3a217 |
 | GAM-T73 | 2026-11-27 | feature | open | AbsurdMoves is documented and ready for the v22 family release | — |
-| GAM-T74 | 2026-11-27 | feature | open | Both READMEs describe the v22 behaviour and link the Thunderstore listing | — |
-| GAM-T75 | 2026-11-27 | docs | open | README.md and package/README.md match v22: move settings follow the host (HostLevelSettings, G.EZ-T145), the bullet-time broadcast fix (GAM-T72), current version lines, and a link to the Thunderstore listing GtfoEZAbsurdMoves | — |
+| GAM-T74 | 2026-11-27 | feature | open | docs/overview.md and package/README.md describe the v22 behaviour and link the Thunderstore listing | — |
+| GAM-T75 | 2026-11-27 | docs | open | docs/overview.md and package/README.md match v22: move settings follow the host (HostLevelSettings, G.EZ-T145), the bullet-time broadcast fix (GAM-T72), current version lines, and a link to the Thunderstore listing GtfoEZAbsurdMoves | — |
+| GAM-T76 | 2026-11-27 | feature | wont-do | MS-60 check #2 (exists) fails: Thunderstore listing MindAttic/GtfoEZAbsurdMoves shows the milestone release | portfolio reset: covered by the milestone's own tasks; the check passes when they are done (steward does not re-propose a declined check ticket) |
+| GAM-T77 | 2026-11-29 | feature | closed | Replace the README-rendered GitHub Page with a marketing brochure (.github/brochure.json, shared Agency generator, MAT-T356) | af5e6d4 |
+| GAM-T78 | 2026-11-29 | chore | closed | README.md becomes the standard short pointer to the repo's MindAttic docs wiki page; its full content moves to docs/overview.md, the wiki front page (MAT-T355) | — |
+| GAM-T79 | 2026-11-30 | feature | closed | Built: the full move set behind one toggle, with bullet time | built: shipped in GtfoEZAbsurdMoves v21 (b833e6a); docs/overview.md |
+| GAM-T80 | 2026-11-30 | feature | closed | Built: double jump, ground pound, mantling, slide, dodge and fire on the move | built: shipped in GtfoEZAbsurdMoves v21 (b833e6a); docs/overview.md |
+| GAM-T81 | 2026-11-30 | feature | closed | As a player, I want a second jump in mid-air ([Double Jump]) | built: shipped in GtfoEZAbsurdMoves v21 (b833e6a); docs/overview.md |
+| GAM-T82 | 2026-11-30 | feature | closed | As a player, I want to slam down from the air and hit what is below ([Ground Pound]) | built: shipped in GtfoEZAbsurdMoves v21 (b833e6a); docs/overview.md |
+| GAM-T83 | 2026-11-30 | feature | closed | As a player, I want to climb up ledges I reach ([Mantling]) | built: shipped in GtfoEZAbsurdMoves v21 (b833e6a); docs/overview.md |
+| GAM-T84 | 2026-11-30 | feature | closed | As a player, I want to slide out of a sprint ([Slide]) | built: shipped in GtfoEZAbsurdMoves v21 (b833e6a); docs/overview.md |
+| GAM-T85 | 2026-11-30 | feature | closed | As a player, I want a quick dodge in any direction ([Dodge], formerly GTFO.EZ's dash) | built: shipped in GtfoEZAbsurdMoves v21 (b833e6a); docs/overview.md |
+| GAM-T86 | 2026-11-30 | feature | closed | As a player, I want to shoot while sprinting and moving ([Fire On The Move]) | built: shipped in GtfoEZAbsurdMoves v21 (b833e6a); docs/overview.md |
+| GAM-T87 | 2026-11-30 | feature | closed | Built: bullet time, the Absurd Moves toggle and team-visible messages | built: shipped in GtfoEZAbsurdMoves v21 (b833e6a); docs/overview.md |
+| GAM-T88 | 2026-11-30 | feature | closed | As a player, I want to trigger bullet time that slows the game for the team, announced as triggered by me ([Bullet Time]) | built: shipped in GtfoEZAbsurdMoves v21 (b833e6a); docs/overview.md |
+| GAM-T89 | 2026-11-30 | feature | closed | As a player, I want one toggle that turns every absurd move on or off, so that a run can start vanilla | built: shipped in GtfoEZAbsurdMoves v21 (b833e6a); docs/overview.md |
+| GAM-T90 | 2026-11-30 | feature | closed | As a player, I want to install AbsurdMoves from its Thunderstore listing | built: v21.0.0 (b833e6a), https://thunderstore.io/c/gtfo/p/MindAttic/GtfoEZAbsurdMoves/ |

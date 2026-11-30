@@ -22,6 +22,11 @@ The file's first entry switches the whole mod off, for a mod manager profile tha
 |---|---|---|
 | `Enabled` | true | Turn the whole mod on or off. When false, the mod loads nothing: no patches, no moves, no hotkeys. Takes effect on restart. |
 
+## Scope
+
+The complete product, every feature built or still to come, is written down in [SPEC.md](SPEC.md), with each
+story tied to its ticket. The current finish line, and what it takes to reach it, is [RELEASE.md](RELEASE.md).
+This mod's current milestone is its last: once it is reached, the product is finished.
 ## Absurd Moves toggle
 
 Every move below is off at the start of a level. **Press Home** to turn Absurd Moves on; press it
