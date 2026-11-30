@@ -94,7 +94,7 @@ _Nothing recorded yet._
 | GAM-T71 | 2026-11-24 | fix | wont-do | Hunt the whole repo for real bugs with no time limit and fix every confirmed one | portfolio reset: open-ended bughunt loop, no concrete defect |
 | GAM-T72 | 2026-11-26 | fix | closed | BulletTime: a failed trigger broadcast cancels the player's own bullet time | 8c3a217 |
 | GAM-T73 | 2026-11-27 | feature | open | AbsurdMoves is documented and ready for the v22 family release | — |
-| GAM-T74 | 2026-11-27 | feature | open | docs/overview.md and package/README.md describe the v22 behaviour and link the Thunderstore listing | — |
+| GAM-T74 | 2026-11-27 | feature | open | The overview and the Thunderstore page describe the v22 behaviour and link the listing | — |
 | GAM-T75 | 2026-11-27 | docs | open | docs/overview.md and package/README.md match v22: move settings follow the host (HostLevelSettings, G.EZ-T145), the bullet-time broadcast fix (GAM-T72), current version lines, and a link to the Thunderstore listing GtfoEZAbsurdMoves | — |
 | GAM-T76 | 2026-11-27 | feature | wont-do | MS-60 check #2 (exists) fails: Thunderstore listing MindAttic/GtfoEZAbsurdMoves shows the milestone release | portfolio reset: covered by the milestone's own tasks; the check passes when they are done (steward does not re-propose a declined check ticket) |
 | GAM-T77 | 2026-11-29 | feature | closed | Replace the README-rendered GitHub Page with a marketing brochure (.github/brochure.json, shared Agency generator, MAT-T356) | af5e6d4 |

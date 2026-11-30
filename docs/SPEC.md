@@ -10,6 +10,8 @@ status: living
 > in the tree. `docs/RELEASE.md` says which part of this the current milestone delivers.
 
 ## 1. Product definition
+In `docs/ECOSYSTEM.md` (the workspace's source), this repo is a product in the Mods family, a GTFO.EZ family member built on Mods.GTFO.EZ.Shared and released with the family by Mods.GTFO.EZ.
+
 GTFO.EZ.AbsurdMoves is the GTFO.EZ family's movement mod: double jump, ground pound, mantling, slide, dodge, fire on
 the move and bullet time, behind one Absurd Moves toggle, with team-visible messages. The finished product is the
 v22 release: move settings follow the host and the docs match v22. The move set is complete.
@@ -58,6 +60,7 @@ The v22 package itself ships with the family release (G.EZ-T143 in Mods.GTFO.EZ)
 - BepInExPack_GTFO and GTFO-API on the current GTFO build. `[0. Mod] Enabled = false` leaves the game untouched.
 
 ## 6. Interfaces and dependencies
+- **Platform (per `docs/ECOSYSTEM.md`):** common code: Mods.GTFO.EZ.Shared; shipping: the family release in Mods.GTFO.EZ (G.EZ-T143, which requires GAM-T75); the plan: MindAttic.Tickets.
 - **Compiles in:** Mods.GTFO.EZ.Shared. **Receives settings from:** GTFO.EZ. **Released by:** the family `/publish`.
 
 ## 7. Release sequence
@@ -67,3 +70,4 @@ The v22 package itself ships with the family release (G.EZ-T143 in Mods.GTFO.EZ)
 | Date | Change to scope | Ticket |
 |---|---|---|
 | 2026-11-30 | Specification written from overview, BIBLE, RELEASE, code and ticket history | MAT-T399 |
+| 2026-11-30 | MAT-T462 source-to-sea pass: 1 renamed (GAM-T74), 0 buckets dissolved, 0 requires added here (G.EZ-T143 now requires GAM-T75), 0 platform re-points | MAT-T474 |
