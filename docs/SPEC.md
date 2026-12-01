@@ -40,6 +40,9 @@ v22 release: move settings follow the host and the docs match v22. The move set 
 - **S1.1.4 Slide** — GAM-T84 — built
 - **S1.1.5 Dodge** — GAM-T85 — built
 - **S1.1.6 Fire on the move** — GAM-T86 — built
+- **S1.1.7 Move sounds from Shared (debt)** — GAM-T97 — MS-60
+  Acceptance: Given ground pound and bullet time, then their sounds and loops play through Mods.GTFO.EZ.Shared's
+  `GameSounds` and `LoopSoundSet` (GES-T32); the mod keeps only the MonoBehaviour that ticks the set.
   Acceptance (each): Given Absurd Moves on and the move's section enabled, when I perform its input, then the move happens with the configured values.
 
 #### F1.2 Bullet time and the toggle — GAM-T87 — built
@@ -49,6 +52,18 @@ v22 release: move settings follow the host and the docs match v22. The move set 
 - **S1.2.3 Team-visible messages** — GAM-T66 — built. Evidence: 9b7ea6b.
 - **S1.2.4 A failed broadcast keeps your own bullet time** — GAM-T72 — built. Evidence: 8c3a217.
 - **S1.2.5 GtfoEZAbsurdMoves on Thunderstore** — GAM-T90 — built. Evidence: v21.0.0 (b833e6a).
+- **S1.2.6 Developer build and package** — GAM-T95 — built. Evidence: 779e69d (`build.ps1`).
+
+#### F1.3 Configured from its .cfg — GAM-T91 — built
+- **S1.3.1 Master switch** — GAM-T92 — built. Evidence: 2bc02fc.
+  Acceptance: Given `[0. Mod] Enabled = false`, when the game starts, then the mod loads nothing.
+- **S1.3.2 Changed defaults reach old configs** — GAM-T93 — built. Evidence: 7e3f499.
+  Acceptance: Given a setting still on its old default, when the mod loads, then it moves to the new default once; a value the player set is never touched.
+- **S1.3.3 Move settings follow the host** — GAM-T94 — built. Evidence: f1f5f6f (G.EZ-T145).
+  Acceptance: Given someone else's lobby, when GTFO.EZ hands over the host's values, then they are used in memory, never saved, and leaving puts my own back.
+- **S1.3.4 Config plumbing from Shared (debt)** — GAM-T96 — MS-60
+  Acceptance: Given S1.3.2 and S1.3.3, then they run on Mods.GTFO.EZ.Shared's `ConfigDefaults` and `HostValues`
+  (GES-T30, GES-T31); the mod keeps only its migration table and the public `HostLevelSettings` facade.
 
 ### E2. AbsurdMoves v22 release — GAM-T73 — MS-60
 #### F2.1 Docs describe v22 and link the listing — GAM-T74 — MS-60
@@ -71,3 +86,4 @@ The v22 package itself ships with the family release (G.EZ-T143 in Mods.GTFO.EZ)
 |---|---|---|
 | 2026-11-30 | Specification written from overview, BIBLE, RELEASE, code and ticket history | MAT-T399 |
 | 2026-11-30 | MAT-T462 single-source pass: 1 renamed (GAM-T74), 0 buckets dissolved, 0 requires added here (G.EZ-T143 now requires GAM-T75), 0 platform re-points | MAT-T474 |
+| 2026-11-30 | Build-up comb (MAT-T484): built F1.3 "Configured from its .cfg" (GAM-T91 to T94) and S1.2.6 (GAM-T95), which no story covered; debt S1.1.7 (GAM-T97) and S1.3.4 (GAM-T96) move copied family plumbing onto Mods.GTFO.EZ.Shared | GAM-T96 |
