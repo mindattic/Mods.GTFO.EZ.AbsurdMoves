@@ -40,7 +40,7 @@ v22 release: move settings follow the host and the docs match v22. The move set 
 - **S1.1.4 Slide** — GAM-T84 — built
 - **S1.1.5 Dodge** — GAM-T85 — built
 - **S1.1.6 Fire on the move** — GAM-T86 — built
-- **S1.1.7 Move sounds from Shared (debt)** — GAM-T97 — MS-60
+- **S1.1.7 Move sounds from Shared (debt)** — GAM-T97 — built
   Acceptance: Given ground pound and bullet time, then their sounds and loops play through Mods.GTFO.EZ.Shared's
   `GameSounds` and `LoopSoundSet` (GES-T32); the mod keeps only the MonoBehaviour that ticks the set.
   Acceptance (each): Given Absurd Moves on and the move's section enabled, when I perform its input, then the move happens with the configured values.

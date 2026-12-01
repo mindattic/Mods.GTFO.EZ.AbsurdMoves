@@ -194,7 +194,7 @@ internal sealed class BulletTime : MonoBehaviour
             var id = AkSoundEngine.GetIDFromString(parts[0]);
             rtpcs.Add((id, value, CellSound.GetGlobalRTPCValue(id)));
         }
-        if (PlayerManager.GetLocalPlayerAgent() is { } player) Sounds.Play(enterSound.Value, player.Position);
+        if (PlayerManager.GetLocalPlayerAgent() is { } player) GameSounds.Play(enterSound.Value, player.Position, Plugin.NAME);
         return true;
     }
 
@@ -243,7 +243,7 @@ internal sealed class BulletTime : MonoBehaviour
         readyAt = Time.unscaledTime + cooldown.Value;
         announceReady = true;
         if (GameStateManager.CurrentStateName == eGameStateName.InLevel && PlayerManager.GetLocalPlayerAgent() is { } player)
-            Sounds.Play(exitSound.Value, player.Position);
+            GameSounds.Play(exitSound.Value, player.Position, Plugin.NAME);
     }
 
     // GTFO-API sends structs as raw bytes: the triggerer's duration (real seconds) and time scale.

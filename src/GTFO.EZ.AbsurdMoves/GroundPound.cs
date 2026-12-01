@@ -159,7 +159,7 @@ internal static class GroundPound
     [HideFromIl2Cpp]
     private static void Land(Vector3 at, PlayerAgent? pounder)
     {
-        Sounds.Play(ImpactSound.Value, at);
+        GameSounds.Play(ImpactSound.Value, at, Plugin.NAME);
         SpawnDebris(at);
         if (!SNet.IsMaster) return;
 

@@ -243,11 +243,12 @@ src/GTFO.EZ.AbsurdMoves/
   FireMidAir.cs        Lets your guns fire in the air
   FireWhileRunning.cs  Lets your guns fire while sprinting
   HostLevelSettings.cs Public hook GTFO.EZ hands the host's move settings to; the swap is Shared's HostValues
-  Sounds.cs            One-shot and looping Wwise sound helpers
+  Sounds.cs            LoopSounds: ticks Shared's LoopSoundSet each frame (one-shot sounds use Shared's GameSounds)
   Shared/              linked from external/GTFO.EZ.Shared (a git submodule; change it there):
                        SharedOwner, the Insert/Delete toggles, MessageHelper and RemoteEvents
                        (throw-safe GTFO-API network events, used by bullet time and ground pound),
-                       ConfigDefaults (changed defaults) and HostValues (the host's settings in memory)
+                       ConfigDefaults (changed defaults), HostValues (the host's settings in memory)
+                       and GameSounds (one-shot sounds and LoopSoundSet loops)
 package/               Thunderstore manifest, icon (256x256, from logo.png), README and changelog
 logo.png               Full-size logo
 ```

@@ -30,7 +30,7 @@ and bullet time, plus firing mid-air and while sprinting.
    ├─ BulletTime (broadcast .v2 with duration and scale)
    ├─ FireMidAir, FireWhileRunning
    └─ HostLevelSettings (host's move settings)
- external/GTFO.EZ.Shared (SharedOwner, InfiniteToggles, MessageHelper, RemoteEvents, ConfigDefaults, HostValues)
+ external/GTFO.EZ.Shared (SharedOwner, InfiniteToggles, MessageHelper, RemoteEvents, ConfigDefaults, HostValues, GameSounds)
 ```
 ### 4.1 Projects
 `src/GTFO.EZ.AbsurdMoves` (plugin), `package/` (Thunderstore manifest and README).
