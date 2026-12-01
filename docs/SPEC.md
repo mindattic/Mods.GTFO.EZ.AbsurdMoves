@@ -70,4 +70,4 @@ The v22 package itself ships with the family release (G.EZ-T143 in Mods.GTFO.EZ)
 | Date | Change to scope | Ticket |
 |---|---|---|
 | 2026-11-30 | Specification written from overview, BIBLE, RELEASE, code and ticket history | MAT-T399 |
-| 2026-11-30 | MAT-T462 source-to-sea pass: 1 renamed (GAM-T74), 0 buckets dissolved, 0 requires added here (G.EZ-T143 now requires GAM-T75), 0 platform re-points | MAT-T474 |
+| 2026-11-30 | MAT-T462 single-source pass: 1 renamed (GAM-T74), 0 buckets dissolved, 0 requires added here (G.EZ-T143 now requires GAM-T75), 0 platform re-points | MAT-T474 |
