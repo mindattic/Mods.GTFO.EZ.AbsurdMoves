@@ -3,7 +3,7 @@
 *(Listed on Thunderstore as `GtfoEZAbsurdMoves`. Package names there can only use letters, numbers
 and underscores, so they can't contain a period.)*
 
-GTFO.EZ.AbsurdMoves is a GTFO.EZ companion mod, built on [GTFO.EZ](https://github.com/mindattic/GTFO.EZ)'s core: it carries GTFO.EZ's shared code (the Insert/Delete infinite health and ammo toggles, and MessageHelper, which puts on-screen messages wherever they fit) and works with or without GTFO.EZ installed. It was called GTFO.AbsurdMoves before its first release.
+GTFO.EZ.AbsurdMoves is a GTFO.EZ companion mod, built on [GTFO.EZ](https://github.com/mindattic/GTFO.EZ)'s core: it carries the family's shared code, compiled in from [GTFO.EZ.Shared](https://github.com/mindattic/Mods.GTFO.EZ.Shared) (the Insert/Delete infinite health and ammo toggles, MessageHelper, which puts on-screen messages wherever they fit, and the plumbing for changed config defaults, the host's settings and game sounds), and works with or without GTFO.EZ installed. It was called GTFO.AbsurdMoves before its first release.
 
 A BepInEx plugin for GTFO that adds new player moves: double jump, ground
 pound, mantling, slide, dodge and bullet time, plus firing on the move.
@@ -181,7 +181,7 @@ gun is never lowered in the first place.
 **Insert** toggles infinite health (no damage to anyone on the team, bots included, whoever presses it) and
 **Delete** infinite ammo (every gun, tool, placed sentry and grenade stays full for the whole team, no reloads), each announced in the event
 log and always in the console too. Both start off. They're the same two keys GTFO.EZ and its Absurd
-companions all have, from one shared copy of the code written in GTFO.EZ; with several of the mods
+companions all have, from one shared copy of the code in GTFO.EZ.Shared; with several of the mods
 installed, only one answers, so a press never toggles twice. (GTFO.CrashTestDummies dropped
 Insert/Delete, and this shared code, in its own v17.)
 
