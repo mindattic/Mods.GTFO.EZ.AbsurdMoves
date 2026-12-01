@@ -80,7 +80,7 @@ internal static class FireWhileRunningPose
             }
 
             var gun = __instance.WieldedItem?.TryCast<BulletWeapon>() != null;
-            if (gun && Moves.InPlay && InputMapper.GetButton.Invoke(InputAction.Fire, eFocusState.FPS)) _lastTrigger = Time.time;
+            if (gun && MoveKit.InPlay && InputMapper.GetButton.Invoke(InputAction.Fire, eFocusState.FPS)) _lastTrigger = Time.time;
             var raised = gun && Time.time - _lastTrigger < RaisedFor;
 
             __instance.IsRunning = !raised;

@@ -56,7 +56,7 @@ internal static class Mantle
             return;
         }
 
-        if (!MovesToggle.Active || !Enabled.Value || Seconds.Value <= 0f || GroundPound.Active || !Moves.InPlay || !Moves.InAir(loc)) return;
+        if (!MovesToggle.Active || !Enabled.Value || Seconds.Value <= 0f || GroundPound.Active || !MoveKit.InPlay || !MoveKit.InAir(loc)) return;
         if (InputMapper.GetAxis.Invoke(InputAction.MoveVertical, eFocusState.FPS) < 0.5f) return;
         if (!FindLedge(agent, out var top, out var forward)) return;
 
@@ -90,7 +90,7 @@ internal static class Mantle
             agent.PlayerCharacterController?.Move(target - agent.transform.position);
             loc.m_verticalVelocity = Vector3.zero;
             loc.m_horizontalVelocity = Vector3.zero;
-            Moves.ResetFallStart(agent, loc);
+            MoveKit.ResetFallStart(agent, loc);
 
             if (t >= 1f) Reset();
         }
@@ -132,7 +132,7 @@ internal static class Mantle
     private static bool FindLedge(PlayerAgent agent, out Vector3 top, out Vector3 forward)
     {
         top = Vector3.zero;
-        forward = Moves.FlatForward(agent);
+        forward = MoveKit.FlatForward(agent);
         var feet = agent.Position;
         var eye = agent.EyePosition.y - feet.y;
         if (eye < 0.5f || eye > 3f) eye = FallbackEyeHeight;

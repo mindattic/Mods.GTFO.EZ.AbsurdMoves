@@ -41,7 +41,7 @@ internal static class MovesToggle
     // Called once a frame, from Moves.Postfix, for the local player's own locomotion only.
     internal static void Tick(PlayerLocomotion loc)
     {
-        if (!Moves.InPlay || !Input.GetKeyDown(key.Value)) return;
+        if (!MoveKit.InPlay || !Input.GetKeyDown(key.Value)) return;
 
         Active = !Active;
         if (!Active) CancelAll(loc);

@@ -60,7 +60,7 @@ internal static class Slide
 
             var velocity = loc.HorizontalVelocity;
             velocity.y = 0f;
-            _direction = velocity.sqrMagnitude > 0.25f ? velocity.normalized : Moves.FlatForward(agent);
+            _direction = velocity.sqrMagnitude > 0.25f ? velocity.normalized : MoveKit.FlatForward(agent);
             // Never slower than you were already running (a boosted sprint keeps its edge).
             _startSpeed = Mathf.Max(Speed.Value, velocity.magnitude);
             // The game gave the crouch its own little push as it left the sprint; the slide replaces

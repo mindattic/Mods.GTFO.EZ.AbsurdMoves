@@ -29,7 +29,7 @@ internal static class FireMidAir
         __state = Untouched;
         if (!MovesToggle.Active || !Enabled.Value) return;
         var loc = FireGate.LocalLocomotion(__instance);
-        if (loc == null || !Moves.InAir(loc)) return;
+        if (loc == null || !MoveKit.InAir(loc)) return;
         __state = (byte)loc.m_currentStateEnum;
         loc.m_currentStateEnum = PlayerLocomotion.PLOC_State.Stand;
     }

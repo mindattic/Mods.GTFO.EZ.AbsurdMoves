@@ -42,7 +42,7 @@ internal static class AirMoves
 
     internal static void Tick(PlayerAgent agent, PlayerLocomotion loc)
     {
-        if (!Moves.InAir(loc))
+        if (!MoveKit.InAir(loc))
         {
             _airborneSince = -1f;
             _doubleJumpUsed = false;
@@ -51,13 +51,13 @@ internal static class AirMoves
         if (_airborneSince < 0f) _airborneSince = Time.time;
         if (!MovesToggle.Active || GroundPound.Active || !DoubleJumpEnabled.Value || _doubleJumpUsed) return;
 
-        var jumpDown = Moves.InPlay && InputMapper.GetButtonDown.Invoke(InputAction.Jump, eFocusState.FPS);
+        var jumpDown = MoveKit.InPlay && InputMapper.GetButtonDown.Invoke(InputAction.Jump, eFocusState.FPS);
         if (!jumpDown || Time.time - _airborneSince <= SecondPressAfter) return;
 
         // A whole new jump from where you are: the game's own jump state re-entered (so it moves and
         // syncs as a ground jump does), then its upward speed scaled so the second jump goes higher.
         _doubleJumpUsed = true;
-        Moves.ResetFallStart(agent, loc);
+        MoveKit.ResetFallStart(agent, loc);
         loc.ChangeState(PlayerLocomotion.PLOC_State.Jump, false);
         loc.m_verticalVelocity *= Mathf.Max(0.1f, SecondJumpHeightMultiplier.Value);
     }

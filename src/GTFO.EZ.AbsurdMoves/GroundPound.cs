@@ -112,7 +112,7 @@ internal static class GroundPound
 
         if (_pounding)
         {
-            if (!Moves.InAir(loc))
+            if (!MoveKit.InAir(loc))
             {
                 if (!OnFeet(loc))
                 {
@@ -137,11 +137,11 @@ internal static class GroundPound
             loc.m_verticalVelocity = v;
             loc.m_horizontalVelocity = Vector3.zero;
             loc.DisableFallDamageTemporarily = true;
-            Moves.ResetFallStart(agent, loc);
+            MoveKit.ResetFallStart(agent, loc);
             return;
         }
 
-        if (!MovesToggle.Active || !Enabled.Value || Mantle.Active || !Moves.InAir(loc) || !Moves.InPlay) return;
+        if (!MovesToggle.Active || !Enabled.Value || Mantle.Active || !MoveKit.InAir(loc) || !MoveKit.InPlay) return;
         if (!InputMapper.GetButtonDown.Invoke(InputAction.Crouch, eFocusState.FPS)) return;
         if (Physics.Raycast(agent.Position + Vector3.up * 0.2f, Vector3.down, MinHeight.Value + 0.2f, LayerManager.MASK_WORLD)) return;
 

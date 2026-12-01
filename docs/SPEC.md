@@ -40,6 +40,8 @@ v22 release: move settings follow the host and the docs match v22. The move set 
 - **S1.1.4 Slide** — GAM-T84 — built
 - **S1.1.5 Dodge** — GAM-T85 — built
 - **S1.1.6 Fire on the move** — GAM-T86 — built
+- **S1.1.8 Move helpers apart from the driver (debt)** — GAM-T99 — built
+  Acceptance: Then the helpers every move uses live in `MoveKit`, `Moves.cs` only drives, and the dead `JumpSway` is gone.
 - **S1.1.7 Move sounds from Shared (debt)** — GAM-T97 — built
   Acceptance: Given ground pound and bullet time, then their sounds and loops play through Mods.GTFO.EZ.Shared's
   `GameSounds` and `LoopSoundSet` (GES-T32); the mod keeps only the MonoBehaviour that ticks the set.
@@ -53,6 +55,11 @@ v22 release: move settings follow the host and the docs match v22. The move set 
 - **S1.2.4 A failed broadcast keeps your own bullet time** — GAM-T72 — built. Evidence: 8c3a217.
 - **S1.2.5 GtfoEZAbsurdMoves on Thunderstore** — GAM-T90 — built. Evidence: v21.0.0 (b833e6a).
 - **S1.2.6 Developer build and package** — GAM-T95 — built. Evidence: 779e69d (`build.ps1`).
+
+#### E1 membrane
+- **Membrane: Absurd moves works as one** — GAM-T98 — built. Evidence: 2bc02fc (`Plugin.cs`, `Moves.cs`).
+  Plugin binds and starts every feature behind the master switch; the per-frame driver runs the toggle and every move
+  for the local player only and drops every move in progress on death, level end or a new life.
 
 #### F1.3 Configured from its .cfg — GAM-T91 — built
 - **S1.3.1 Master switch** — GAM-T92 — built. Evidence: 2bc02fc.
@@ -87,3 +94,4 @@ The v22 package itself ships with the family release (G.EZ-T143 in Mods.GTFO.EZ)
 | 2026-11-30 | Specification written from overview, BIBLE, RELEASE, code and ticket history | MAT-T399 |
 | 2026-11-30 | MAT-T462 single-source pass: 1 renamed (GAM-T74), 0 buckets dissolved, 0 requires added here (G.EZ-T143 now requires GAM-T75), 0 platform re-points | MAT-T474 |
 | 2026-11-30 | Build-up comb (MAT-T484): built F1.3 "Configured from its .cfg" (GAM-T91 to T94) and S1.2.6 (GAM-T95), which no story covered; debt S1.1.7 (GAM-T97) and S1.3.4 (GAM-T96) move copied family plumbing onto Mods.GTFO.EZ.Shared | GAM-T96 |
+| 2026-11-30 | Build-up refinement R7 re-check (MAT-T484): E1 membrane GAM-T98 filed as built (Plugin.cs, Moves.cs); debt GAM-T99 splits the moves' helpers from the driver | GAM-T99 |

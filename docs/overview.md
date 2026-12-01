@@ -243,7 +243,8 @@ Needs the .NET 6 SDK and a GTFO profile with BepInEx and GTFO-API installed (Bep
 ```
 src/GTFO.EZ.AbsurdMoves/
   Plugin.cs            BepInEx entry point: binds each move's config, applies Harmony patches
-  Moves.cs             Per-frame driver for the local player's movement, and shared helpers
+  Moves.cs             Per-frame driver for the local player's movement: the toggle, then every move
+  MoveKit.cs           What every move asks: in play, in the air, flat forward, fall start
   MovesToggle.cs       Home: switches every move on/off, off at the start of every level
   AirMoves.cs          Double jump
   ConfigMigrations.cs  This mod's changed defaults, moved once by Shared's ConfigDefaults

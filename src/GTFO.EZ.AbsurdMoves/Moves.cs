@@ -4,34 +4,11 @@ using UnityEngine;
 
 namespace GTFO.EZ.AbsurdMoves;
 
-// Shared per-frame driver and helpers for the movement features: runs once per frame for the
-// local player's locomotion only (never a teammate's or a bot's).
+// The per-frame driver that joins the moves and the toggle: runs once per frame for the local player's
+// locomotion only (never a teammate's or a bot's). The helpers every move uses are in MoveKit.
 [HarmonyPatch(typeof(PlayerLocomotion), nameof(PlayerLocomotion.Update))]
 internal static class Moves
 {
-    internal static bool InPlay => FocusStateManager.CurrentState == eFocusState.FPS;
-
-    internal static bool InAir(PlayerLocomotion loc) =>
-        loc.m_currentStateEnum is PlayerLocomotion.PLOC_State.Jump or PlayerLocomotion.PLOC_State.Fall;
-
-    internal static Vector3 FlatForward(PlayerAgent agent)
-    {
-        var forward = agent.FPSCamera != null ? agent.FPSCamera.FlatForward : agent.transform.forward;
-        forward.y = 0f;
-        return forward.sqrMagnitude > 0.0001f ? forward.normalized : Vector3.forward;
-    }
-
-    // Fall damage is measured from where the fall started, so a double jump moves that start
-    // along with you: you only take damage for what you drop after it ends.
-    internal static void ResetFallStart(PlayerAgent agent, PlayerLocomotion loc)
-    {
-        var fall = loc.CurrentState?.TryCast<PLOC_Fall>();
-        if (fall != null) fall.m_startPos = agent.Position;
-    }
-
-    // The held gun's own jump bob, as a normal jump plays it.
-    internal static void JumpSway(PlayerAgent agent) => agent.FPItemHolder?.PlayJumpAnimation();
-
     // A gap this long between updates means the level ended, or the player was dead or gone.
     private const float StaleAfter = 0.5f;
 

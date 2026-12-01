@@ -5,7 +5,7 @@ Every tracked source file and the ticket in this repo's tree that accounts for i
 `powershell -File MindAttic.Agency/shared/buildup/code-ledger.ps1 -Repo Mods.GTFO.EZ.AbsurdMoves`. Rows marked `assigned`
 are written by agents and kept on regeneration; a folder row (ending in `/`) covers every file under it.
 
-**Accounted: 15 of 15 files (100%).** Unseated: 0. Unaccounted: 0.
+**Accounted: 16 of 16 files (100%).** Unseated: 0. Unaccounted: 0.
 
 ## Assigned
 
@@ -21,9 +21,10 @@ are written by agents and kept on regeneration; a folder row (ending in `/`) cov
 | `src/GTFO.EZ.AbsurdMoves/GroundPound.cs` | GAM-T82 | assigned | ground pound |
 | `src/GTFO.EZ.AbsurdMoves/HostLevelSettings.cs` | GAM-T96 | assigned | public hook for the host's move settings (S1.3.3); the swap is Shared's HostValues since GAM-T96 |
 | `src/GTFO.EZ.AbsurdMoves/Mantle.cs` | GAM-T83 | assigned | mantling |
-| `src/GTFO.EZ.AbsurdMoves/Moves.cs` | GAM-T79 | assigned | per-frame driver of every move and the toggle: spans F1.1 and F1.2 |
+| `src/GTFO.EZ.AbsurdMoves/MoveKit.cs` | GAM-T99 | assigned | the helpers every move uses (F1.1), split from the driver |
+| `src/GTFO.EZ.AbsurdMoves/Moves.cs` | GAM-T98 | assigned | E1's membrane: the per-frame driver of the toggle and every move |
 | `src/GTFO.EZ.AbsurdMoves/MovesToggle.cs` | GAM-T87 | assigned | the toggle and its team message (S1.2.2, S1.2.3) |
-| `src/GTFO.EZ.AbsurdMoves/Plugin.cs` | GAM-T79 | assigned | plugin entry: master switch (S1.3.1), binds and starts every feature |
+| `src/GTFO.EZ.AbsurdMoves/Plugin.cs` | GAM-T98 | assigned | E1's membrane: master switch (S1.3.1), binds and starts every feature |
 | `src/GTFO.EZ.AbsurdMoves/Slide.cs` | GAM-T84 | assigned | slide |
 | `src/GTFO.EZ.AbsurdMoves/Sounds.cs` | GAM-T97 | assigned | LoopSounds driver for Shared's LoopSoundSet since GAM-T97 |
 
@@ -41,8 +42,9 @@ are written by agents and kept on regeneration; a folder row (ending in `/`) cov
 | `src/GTFO.EZ.AbsurdMoves/GroundPound.cs` | accounted | GAM-T82 | assigned |  |
 | `src/GTFO.EZ.AbsurdMoves/HostLevelSettings.cs` | accounted | GAM-T96 | assigned |  |
 | `src/GTFO.EZ.AbsurdMoves/Mantle.cs` | accounted | GAM-T83 | assigned |  |
-| `src/GTFO.EZ.AbsurdMoves/Moves.cs` | accounted | GAM-T79 | assigned |  |
+| `src/GTFO.EZ.AbsurdMoves/MoveKit.cs` | accounted | GAM-T99 | assigned |  |
+| `src/GTFO.EZ.AbsurdMoves/Moves.cs` | accounted | GAM-T98 | assigned |  |
 | `src/GTFO.EZ.AbsurdMoves/MovesToggle.cs` | accounted | GAM-T87 | assigned |  |
-| `src/GTFO.EZ.AbsurdMoves/Plugin.cs` | accounted | GAM-T79 | assigned |  |
+| `src/GTFO.EZ.AbsurdMoves/Plugin.cs` | accounted | GAM-T98 | assigned |  |
 | `src/GTFO.EZ.AbsurdMoves/Slide.cs` | accounted | GAM-T84 | assigned |  |
 | `src/GTFO.EZ.AbsurdMoves/Sounds.cs` | accounted | GAM-T97 | assigned |  |
