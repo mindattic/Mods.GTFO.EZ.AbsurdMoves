@@ -138,7 +138,10 @@ projectiles alike. It eases into slow motion over 0.4 s, holds, then eases back 
 Once its cooldown is over, the event log on the left says
 "Bullet time ready". The sound
 drops to a hollow, muffled mix, with a deep boom going in and a heartbeat underneath. It's broadcast,
-so the host slows the enemies for the whole team. Needs the GTFO-API plugin.
+so the host slows the enemies for the whole team, and everyone's event log says "Bullet time -
+triggered by Bob". Every player's game runs the triggerer's `DurationSeconds` and `TimeScale`, not its
+own, so the whole team slows by the same amount for the same time. Needs the GTFO-API plugin. If the broadcast can't be sent (GTFO-API missing or failing), your own bullet time still runs; only your
+teammates miss it.
 
 ### `[Bullet Time]`
 
@@ -181,6 +184,14 @@ log and always in the console too. Both start off. They're the same two keys GTF
 companions all have, from one shared copy of the code written in GTFO.EZ; with several of the mods
 installed, only one answers, so a press never toggles twice. (GTFO.CrashTestDummies dropped
 Insert/Delete, and this shared code, in its own v17.)
+
+## Playing in someone else's lobby
+
+Every player's game runs the moves from its own settings, so in someone else's lobby this mod uses the
+**host's** move settings: which moves are on and every number outside `[0. Mod]` (the shockwave, bullet time and
+the rest). GTFO.EZ sends them with its level settings and hands them to this mod; they replace yours in memory
+only, your `.cfg` is never written, and leaving the lobby puts your own back. Without GTFO.EZ installed, your own
+settings are always used.
 
 ## Compatibility
 
