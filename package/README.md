@@ -221,10 +221,11 @@ Needs the .NET 6 SDK and a GTFO profile with BepInEx and GTFO-API installed (Bep
 ```
 src/GTFO.EZ.AbsurdMoves/
   Plugin.cs            BepInEx entry point: binds each move's config, applies Harmony patches
-  Moves.cs             Per-frame driver for the local player's movement, and shared helpers
+  Moves.cs             Per-frame driver for the local player's movement: the toggle, then every move
+  MoveKit.cs           What every move asks: in play, in the air, flat forward, fall start
   MovesToggle.cs       Home: switches every move on/off, off at the start of every level
   AirMoves.cs          Double jump
-  ConfigMigrations.cs  One-time moves of a changed default onto configs still on the old one
+  ConfigMigrations.cs  This mod's changed defaults, moved once by Shared's ConfigDefaults
   GroundPound.cs       Ground pound and its shockwave (host-side enemy pushes)
   Mantle.cs            Pull-up onto ledges no higher than eye level
   Slide.cs             Crouch-while-sprinting slide
@@ -232,7 +233,8 @@ src/GTFO.EZ.AbsurdMoves/
   BulletTime.cs        Left Alt: slows the whole game clock (Time.timeScale, eased in and out) with a muffled Wwise mix
   FireMidAir.cs        Lets your guns fire in the air
   FireWhileRunning.cs  Lets your guns fire while sprinting
-  Sounds.cs            One-shot and looping Wwise sound helpers
+  HostLevelSettings.cs Public hook GTFO.EZ hands the host's move settings to; the swap is Shared's HostValues
+  Sounds.cs            LoopSounds: ticks Shared's LoopSoundSet each frame (one-shot sounds use Shared's GameSounds)
 package/               Thunderstore manifest, icon (256x256, from logo.png), README and changelog
 logo.png               Full-size logo
 ```
