@@ -14,18 +14,18 @@ are written by agents and kept on regeneration; a folder row (ending in `/`) cov
 | `build.ps1` | GAM-T95 | assigned | developer build and Thunderstore package |
 | `src/GTFO.EZ.AbsurdMoves/AirMoves.cs` | GAM-T81 | assigned | double jump |
 | `src/GTFO.EZ.AbsurdMoves/BulletTime.cs` | GAM-T87 | assigned | bullet time, its team messages and the failed-broadcast case (S1.2.1, S1.2.3, S1.2.4) |
-| `src/GTFO.EZ.AbsurdMoves/ConfigMigrations.cs` | GAM-T96 | assigned | one-time default migrations (S1.3.2); a near-copy of the family scheme, debt |
+| `src/GTFO.EZ.AbsurdMoves/ConfigMigrations.cs` | GAM-T96 | assigned | this mod's changed-defaults table (S1.3.2); the scheme is Shared's ConfigDefaults since GAM-T96 |
 | `src/GTFO.EZ.AbsurdMoves/Dodge.cs` | GAM-T85 | assigned | dodge |
 | `src/GTFO.EZ.AbsurdMoves/FireMidAir.cs` | GAM-T86 | assigned | fire mid-air, and FireGate both fire patches use |
 | `src/GTFO.EZ.AbsurdMoves/FireWhileRunning.cs` | GAM-T86 | assigned | fire while running |
 | `src/GTFO.EZ.AbsurdMoves/GroundPound.cs` | GAM-T82 | assigned | ground pound |
-| `src/GTFO.EZ.AbsurdMoves/HostLevelSettings.cs` | GAM-T96 | assigned | move settings follow the host (S1.3.3); a near-copy of AbsurdWeapons' swap, debt |
+| `src/GTFO.EZ.AbsurdMoves/HostLevelSettings.cs` | GAM-T96 | assigned | public hook for the host's move settings (S1.3.3); the swap is Shared's HostValues since GAM-T96 |
 | `src/GTFO.EZ.AbsurdMoves/Mantle.cs` | GAM-T83 | assigned | mantling |
 | `src/GTFO.EZ.AbsurdMoves/Moves.cs` | GAM-T79 | assigned | per-frame driver of every move and the toggle: spans F1.1 and F1.2 |
 | `src/GTFO.EZ.AbsurdMoves/MovesToggle.cs` | GAM-T87 | assigned | the toggle and its team message (S1.2.2, S1.2.3) |
 | `src/GTFO.EZ.AbsurdMoves/Plugin.cs` | GAM-T79 | assigned | plugin entry: master switch (S1.3.1), binds and starts every feature |
 | `src/GTFO.EZ.AbsurdMoves/Slide.cs` | GAM-T84 | assigned | slide |
-| `src/GTFO.EZ.AbsurdMoves/Sounds.cs` | GAM-T97 | assigned | sounds for ground pound and bullet time; copied with drift across the family, debt |
+| `src/GTFO.EZ.AbsurdMoves/Sounds.cs` | GAM-T97 | assigned | LoopSounds driver for Shared's LoopSoundSet since GAM-T97 |
 
 ## Every file
 

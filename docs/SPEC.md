@@ -65,9 +65,9 @@ v22 release: move settings follow the host and the docs match v22. The move set 
   Acceptance: Given S1.3.2 and S1.3.3, then they run on Mods.GTFO.EZ.Shared's `ConfigDefaults` and `HostValues`
   (GES-T30, GES-T31); the mod keeps only its migration table and the public `HostLevelSettings` facade.
 
-### E2. AbsurdMoves v22 release — GAM-T73 — MS-60
-#### F2.1 Docs describe v22 and link the listing — GAM-T74 — MS-60
-- **S2.1.1 Docs match v22** — GAM-T75 — MS-60
+### E2. AbsurdMoves v22 release — GAM-T73 — built
+#### F2.1 Docs describe v22 and link the listing — GAM-T74 — built
+- **S2.1.1 Docs match v22** — GAM-T75 — built. Evidence: 2b0c21a.
   Acceptance: Given `docs/overview.md` and `package/README.md`, when read, then they cover host-following move settings (G.EZ-T145), the bullet-time fix and current versions, and link the listing.
 The v22 package itself ships with the family release (G.EZ-T143 in Mods.GTFO.EZ).
 
