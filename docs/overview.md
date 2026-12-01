@@ -234,7 +234,7 @@ src/GTFO.EZ.AbsurdMoves/
   Moves.cs             Per-frame driver for the local player's movement, and shared helpers
   MovesToggle.cs       Home: switches every move on/off, off at the start of every level
   AirMoves.cs          Double jump
-  ConfigMigrations.cs  One-time moves of a changed default onto configs still on the old one
+  ConfigMigrations.cs  This mod's changed defaults, moved once by Shared's ConfigDefaults
   GroundPound.cs       Ground pound and its shockwave (host-side enemy pushes)
   Mantle.cs            Pull-up onto ledges no higher than eye level
   Slide.cs             Crouch-while-sprinting slide
@@ -242,10 +242,12 @@ src/GTFO.EZ.AbsurdMoves/
   BulletTime.cs        Left Alt: slows the whole game clock (Time.timeScale, eased in and out) with a muffled Wwise mix
   FireMidAir.cs        Lets your guns fire in the air
   FireWhileRunning.cs  Lets your guns fire while sprinting
+  HostLevelSettings.cs Public hook GTFO.EZ hands the host's move settings to; the swap is Shared's HostValues
   Sounds.cs            One-shot and looping Wwise sound helpers
   Shared/              linked from external/GTFO.EZ.Shared (a git submodule; change it there):
                        SharedOwner, the Insert/Delete toggles, MessageHelper and RemoteEvents
-                       (throw-safe GTFO-API network events, used by bullet time and ground pound)
+                       (throw-safe GTFO-API network events, used by bullet time and ground pound),
+                       ConfigDefaults (changed defaults) and HostValues (the host's settings in memory)
 package/               Thunderstore manifest, icon (256x256, from logo.png), README and changelog
 logo.png               Full-size logo
 ```

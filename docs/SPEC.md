@@ -61,7 +61,7 @@ v22 release: move settings follow the host and the docs match v22. The move set 
   Acceptance: Given a setting still on its old default, when the mod loads, then it moves to the new default once; a value the player set is never touched.
 - **S1.3.3 Move settings follow the host** — GAM-T94 — built. Evidence: f1f5f6f (G.EZ-T145).
   Acceptance: Given someone else's lobby, when GTFO.EZ hands over the host's values, then they are used in memory, never saved, and leaving puts my own back.
-- **S1.3.4 Config plumbing from Shared (debt)** — GAM-T96 — MS-60
+- **S1.3.4 Config plumbing from Shared (debt)** — GAM-T96 — built
   Acceptance: Given S1.3.2 and S1.3.3, then they run on Mods.GTFO.EZ.Shared's `ConfigDefaults` and `HostValues`
   (GES-T30, GES-T31); the mod keeps only its migration table and the public `HostLevelSettings` facade.
 
