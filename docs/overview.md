@@ -258,7 +258,7 @@ src/GTFO.EZ.AbsurdMoves/
   HostLevelSettings.cs Public hook GTFO.EZ hands the host's move settings to; the swap is Shared's HostValues
   Sounds.cs            LoopSounds: ticks Shared's LoopSoundSet each frame (one-shot sounds use Shared's GameSounds)
   Shared/              linked from external/GTFO.EZ.Shared (a git submodule; change it there):
-                       SharedOwner, the Insert/Delete toggles, MessageHelper and RemoteEvents
+                       SharedOwner, the Insert/Delete toggles, PlayerNames, MessageHelper and RemoteEvents
                        (throw-safe GTFO-API network events, used by bullet time and ground pound),
                        ConfigDefaults (changed defaults), HostValues (the host's settings in memory)
                        and GameSounds (one-shot sounds and LoopSoundSet loops)

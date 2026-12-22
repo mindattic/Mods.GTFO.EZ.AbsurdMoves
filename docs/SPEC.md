@@ -71,6 +71,9 @@ v22 release: move settings follow the host and the docs match v22. The move set 
 - **S1.3.4 Config plumbing from Shared (debt)** — GAM-T96 — built
   Acceptance: Given S1.3.2 and S1.3.3, then they run on Mods.GTFO.EZ.Shared's `ConfigDefaults` and `HostValues`
   (GES-T30, GES-T31); the mod keeps only its migration table and the public `HostLevelSettings` facade.
+- **S1.3.5 Player names from Shared (debt)** — GAM-T101 — built
+  Acceptance: Given the toggle's or bullet time's announcement, then the name comes from Mods.GTFO.EZ.Shared's
+  `PlayerNames` (GES-T43), with this mod's own fallback, "a teammate".
 
 ### E2. AbsurdMoves v22 release — GAM-T73 — built
 #### F2.1 Docs describe v22 and link the listing — GAM-T74 — built

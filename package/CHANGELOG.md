@@ -1,5 +1,10 @@
 # Changelog
 
+## Unreleased
+
+- **Player names from GTFO.EZ.Shared (GAM-T101).** The Absurd Moves and bullet time announcements read
+  names through Shared's one lookup (pinned at 9f6e1d1); every message reads as before.
+
 ## 21.0.0
 
 - **Absurd Moves on/off is announced to the team.** Pressing Home still switches only your own moves,

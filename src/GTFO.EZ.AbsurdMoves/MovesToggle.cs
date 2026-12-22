@@ -56,17 +56,8 @@ internal static class MovesToggle
         }
     }
 
-    // A player's nickname by their SNet lookup, or "a teammate" when it can't be found.
-    internal static string PlayerName(ulong lookup)
-    {
-        try
-        {
-            if (lookup != 0 && SNet.TryGetPlayer(lookup, out var player) && player != null && !string.IsNullOrWhiteSpace(player.NickName))
-                return player.NickName;
-        }
-        catch (Exception) { }
-        return "a teammate";
-    }
+    // The family's player-name lookup (GAM-T101), with this mod's word for a player it can't name.
+    internal static string PlayerName(ulong lookup) => PlayerNames.Of(lookup, "a teammate");
 
     // The level ended, or the player died or left: back off, the same as every move's own state.
     internal static void ResetForLevel() => Active = false;
